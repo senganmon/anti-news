@@ -1,32 +1,82 @@
 {
   "exclude_words": [
-    "衝撃", "ヤバい", "朗報", "悲報", "炎上", "まとめ", "【速報】",
-    "AI", "ChatGPT", "Gemini", "キャンプ", "釣り", "投資", "NISA", "暗号資産", "仮想通貨", "株"
+    "衝撃", "ヤバい", "朗報", "悲報", "炎上", "まとめ", "【速報】", "PR", "キャンペーン", "セール", "発売", "予約"
   ],
   "genres": [
     {
-      "name": "林業・木材・農業",
-      "url": "https://news.google.com/rss/search?q=林業+OR+稲作+OR+酪農+when:3d&hl=ja&gl=JP&ceid=JP:ja"
+      "id": "deep_hobby",
+      "name": "ニッチな趣味・収集",
+      "url": "https://news.google.com/rss/search?q=(愛好家+OR+コレクター+OR+マニア+OR+沼)+コラム+when:7d&hl=ja&gl=JP&ceid=JP:ja"
     },
     {
-      "name": "建築・土木・インフラ",
-      "url": "https://news.google.com/rss/search?q=橋梁+OR+ダム+OR+舗装+OR+建築基準+when:3d&hl=ja&gl=JP&ceid=JP:ja"
+      "id": "food_history",
+      "name": "食文化・郷土料理の雑学",
+      "url": "https://news.google.com/rss/search?q=(食文化+OR+発祥+OR+郷土料理+OR+発酵)+コラム+when:7d&hl=ja&gl=JP&ceid=JP:ja"
     },
     {
-      "name": "繊維・素材・物流",
-      "url": "https://news.google.com/rss/search?q=繊維+OR+化学素材+OR+海運+OR+コンテナ船+when:3d&hl=ja&gl=JP&ceid=JP:ja"
+      "id": "language",
+      "name": "言葉・方言・語源",
+      "url": "https://news.google.com/rss/search?q=(語源+OR+方言+OR+漢字+OR+日本語)+雑学+OR+コラム+when:7d&hl=ja&gl=JP&ceid=JP:ja"
     },
     {
-      "name": "法改正・知財・行政",
-      "url": "https://news.google.com/rss/search?q=特許+OR+省令+OR+条例+OR+審議会+when:3d&hl=ja&gl=JP&ceid=JP:ja"
+      "id": "history_trivia",
+      "name": "歴史の裏話・古地図",
+      "url": "https://news.google.com/rss/search?q=(古地図+OR+江戸+OR+昭和レトロ+OR+歴史ミステリー)+コラム+when:7d&hl=ja&gl=JP&ceid=JP:ja"
     },
     {
-      "name": "考古学・古文書・美術",
-      "url": "https://news.google.com/rss/search?q=遺跡発掘+OR+古文書+OR+文化財修復+when:3d&hl=ja&gl=JP&ceid=JP:ja"
+      "id": "architecture_art",
+      "name": "建築・工芸・デザイン",
+      "url": "https://news.google.com/rss/search?q=(職人+OR+伝統工芸+OR+建築+OR+団地)+インタビュー+OR+コラム+when:7d&hl=ja&gl=JP&ceid=JP:ja"
     },
     {
-      "name": "医療・創薬・歯科",
-      "url": "https://news.google.com/rss/search?q=治験+OR+新薬承認+OR+歯科医療+when:3d&hl=ja&gl=JP&ceid=JP:ja"
+      "id": "nature_science",
+      "name": "生き物・自然・宇宙",
+      "url": "https://news.google.com/rss/search?q=(深海+OR+昆虫+OR+植物+OR+宇宙)+雑学+OR+研究+when:7d&hl=ja&gl=JP&ceid=JP:ja"
+    },
+    {
+      "id": "book_essay",
+      "name": "読書・エッセイ・思想",
+      "url": "https://news.google.com/rss/search?q=(書評+OR+エッセイ+OR+哲学)+コラム+when:7d&hl=ja&gl=JP&ceid=JP:ja"
+    },
+    {
+      "id": "music_culture",
+      "name": "音楽・映画・舞台",
+      "url": "https://news.google.com/rss/search?q=(クラシック+OR+落語+OR+ミニシアター+OR+ジャズ)+コラム+when:7d&hl=ja&gl=JP&ceid=JP:ja"
+    },
+    {
+      "id": "travel_local",
+      "name": "ディープな旅・秘境",
+      "url": "https://news.google.com/rss/search?q=(秘境+OR+廃線+OR+離島+OR+銭湯)+紀行+OR+コラム+when:7d&hl=ja&gl=JP&ceid=JP:ja"
+    },
+    {
+      "id": "sports_minor",
+      "name": "マイナースポーツ・格闘技",
+      "url": "https://news.google.com/rss/search?q=(マイナースポーツ+OR+チェス+OR+将棋+OR+ボードゲーム)+コラム+when:7d&hl=ja&gl=JP&ceid=JP:ja"
+    },
+    {
+      "id": "camp_outdoor",
+      "name": "アウトドア・釣り・自然体験",
+      "url": "https://news.google.com/rss/search?q=(キャンプ+OR+登山+OR+釣り)+エッセイ+OR+コラム+when:7d&hl=ja&gl=JP&ceid=JP:ja"
+    },
+    {
+      "id": "tech_ai",
+      "name": "テクノロジー・AI・ガジェット",
+      "url": "https://news.google.com/rss/search?q=(AI+OR+ガジェット+OR+プログラミング)+コラム+when:7d&hl=ja&gl=JP&ceid=JP:ja"
+    },
+    {
+      "id": "money_biz",
+      "name": "経済・投資・ビジネス",
+      "url": "https://news.google.com/rss/search?q=(投資+OR+経済史+OR+企業文化)+コラム+when:7d&hl=ja&gl=JP&ceid=JP:ja"
+    },
+    {
+      "id": "fashion_lifestyle",
+      "name": "ファッション・雑貨・文房具",
+      "url": "https://news.google.com/rss/search?q=(文房具+OR+古着+OR+雑貨)+偏愛+OR+コラム+when:7d&hl=ja&gl=JP&ceid=JP:ja"
+    },
+    {
+      "id": "mystery_urban",
+      "name": "都市伝説・未解決・暗号",
+      "url": "https://news.google.com/rss/search?q=(未解決+OR+暗号+OR+都市伝説+OR+奇書)+考察+OR+コラム+when:7d&hl=ja&gl=JP&ceid=JP:ja"
     }
   ]
 }
