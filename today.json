@@ -1,4 +1,23 @@
 {
-  "updated_at": "2026/12/24 15:50",
-  "articles": []
+  "updated_at": "2026/12/24 15:58",
+  "articles": [
+    {
+      "genre": "医療・創薬・歯科",
+      "title": "皮膚がんに光当てて破壊する「光免疫療法」治験開始、全身の免疫力向上も期待…神戸大病院など - 読売新聞",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9uam10XzdxT2V6XzFPVzRXS2IwdUZXRFkwWlJYbUI2cDdjdEt6TndiQWo4a1RNYkRxVEh5a0otbE1SQUpnam41RVdFeFBuUmd4eGhaeTRFbFJMbTNUNnlLTUphcHo?oc=5",
+      "source": "読売新聞"
+    },
+    {
+      "genre": "繊維・素材・物流",
+      "title": "中国の第十五次五カ年計画「十五五」 繊維過剰生産の是正進むか - 繊研新聞",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE92UnBnS3luQVhRcVBUR1UzdEFJdWtuYU1PLU5NYUJpcXA1VTkyMjc2eUVfWWNVVkExeXNINldpME5kN1EzdFZmUWVHS1AwampF?oc=5",
+      "source": "繊研新聞"
+    },
+    {
+      "genre": "考古学・古文書・美術",
+      "title": "1/23 歴史講演会「古文書が語る東大阪市の歴史と魅力」 主催：東大阪市 - 東大阪バーチャルシティ",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9hS0J4UWYtTTNKdlYwZFNBR0RSQ24wV2ZvYnlEa0FsNTRuUnRpOG80THNJNUlrYW5CSmsyeHgxLXlMUVFQTlFvSmlTOXd3VTU3eV80Q1pkeVR1Zw?oc=5",
+      "source": "東大阪バーチャルシティ"
+    }
+  ]
 }
