@@ -5,7 +5,6 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
   <title>今日の圏外ニュース</title>
 
-  <!-- PWA / iPhoneホーム画面用設定 -->
   <link rel="manifest" href="./manifest.json">
   <link rel="apple-touch-icon" href="./icon.png">
   <meta name="apple-mobile-web-app-capable" content="yes">
@@ -21,9 +20,23 @@
       padding: 20px 16px 40px;
     }
     .wrap { max-width: 520px; margin: 0 auto; }
-    header { margin-bottom: 20px; }
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      margin-bottom: 18px;
+    }
     h1 { font-size: 1.25rem; margin: 0 0 4px; letter-spacing: 0.02em; }
-    .meta { font-size: 0.8rem; color: #666; }
+    .meta { font-size: 0.78rem; color: #666; }
+    .btn-setting {
+      background: #fff;
+      border: 1px solid #dcdcd6;
+      border-radius: 8px;
+      padding: 6px 10px;
+      font-size: 0.8rem;
+      color: #333;
+      cursor: pointer;
+    }
     .card {
       display: block;
       background: #fff;
@@ -47,29 +60,153 @@
     }
     .title { font-size: 1rem; line-height: 1.45; font-weight: 600; margin: 0 0 8px; }
     .source { font-size: 0.75rem; color: #888; }
+
+    /* 設定パネル */
+    .panel {
+      display: none;
+      background: #fff;
+      border-radius: 14px;
+      padding: 18px;
+      margin-bottom: 18px;
+      border: 1px solid #dcdcd6;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+    }
+    .panel.open { display: block; }
+    .panel h2 { font-size: 1rem; margin: 0 0 6px; }
+    .panel p { font-size: 0.8rem; color: #666; margin: 0 0 12px; line-height: 1.4; }
+    .checks { display: grid; gap: 8px; margin-bottom: 16px; }
+    .check-item {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 0.9rem;
+      padding: 6px 8px;
+      border-radius: 8px;
+      background: #f9f9f7;
+    }
+    .check-item input { width: 18px; height: 18px; }
+    .btn-save {
+      width: 100%;
+      background: #222;
+      color: #fff;
+      border: none;
+      border-radius: 10px;
+      padding: 12px;
+      font-size: 0.95rem;
+      font-weight: 600;
+      cursor: pointer;
+    }
   </style>
 </head>
 <body>
   <div class="wrap">
     <header>
-      <h1>今日の圏外ニュース</h1>
-      <div class="meta" id="updated">読み込み中...</div>
+      <div>
+        <h1>今日の圏外ニュース</h1>
+        <div class="meta" id="updated">読み込み中...</div>
+      </div>
+      <button class="btn-setting" id="toggleSettings">興味設定</button>
     </header>
+
+    <section class="panel" id="settingsPanel">
+      <h2>普段「興味がある」項目を選択</h2>
+      <p>チェックを入れたジャンルは<strong>除外</strong>され、それ以外のジャンルから毎日3本ピックアップされます。</p>
+      <div class="checks" id="genreChecks"></div>
+      <button class="btn-save" id="saveSettings">この設定で3本を表示</button>
+    </section>
+
     <main id="list"></main>
   </div>
+
   <script>
+    const STORAGE_KEY = 'anti_news_excluded_genres';
+    let appData = null;
+
+    function getExcluded() {
+      try {
+        const raw = localStorage.getItem(STORAGE_KEY);
+        return raw ? JSON.parse(raw) : null;
+      } catch {
+        return null;
+      }
+    }
+
+    function renderSettings() {
+      const container = document.getElementById('genreChecks');
+      const excluded = getExcluded() || [];
+      container.innerHTML = appData.genres.map(g => `
+        <label class="check-item">
+          <input type="checkbox" value="${g.id}" ${excluded.includes(g.id) ? 'checked' : ''}>
+          <span>${g.name}</span>
+        </label>
+      `).join('');
+    }
+
+    // 日付をシードにして同じ日なら同じ3本が出るようにシャッフル
+    function pickThree(articles) {
+      const today = new Date().toISOString().slice(0, 10).replace(/-/g, '');
+      let seed = parseInt(today, 10);
+      const copy = [...articles];
+      for (let i = copy.length - 1; i > 0; i--) {
+        seed = (seed * 9301 + 49297) % 233280;
+        const j = Math.floor((seed / 233280) * (i + 1));
+        [copy[i], copy[j]] = [copy[j], copy[i]];
+      }
+      // 同じジャンルが被らないよう優先して3本選ぶ
+      const picked = [];
+      const usedGenres = new Set();
+      for (const a of copy) {
+        if (picked.length >= 3) break;
+        if (!usedGenres.has(a.genre_id)) {
+          picked.push(a);
+          usedGenres.add(a.genre_id);
+        }
+      }
+      return picked;
+    }
+
+    function renderArticles() {
+      const excluded = getExcluded() || [];
+      const filtered = appData.articles.filter(a => !excluded.includes(a.genre_id));
+      const picked = pickThree(filtered);
+      const list = document.getElementById('list');
+
+      if (picked.length === 0) {
+        list.innerHTML = '<div class="card"><p class="title">表示できる記事がありません。</p><div class="source">「興味設定」からチェックを減らしてみてください。</div></div>';
+        return;
+      }
+
+      list.innerHTML = picked.map(a => `
+        <a class="card" href="${a.link}" target="_blank" rel="noopener">
+          <span class="genre">${a.genre}</span>
+          <p class="title">${a.title}</p>
+          <div class="source">${a.source || '外部記事'}</div>
+        </a>
+      `).join('');
+    }
+
+    document.getElementById('toggleSettings').addEventListener('click', () => {
+      document.getElementById('settingsPanel').classList.toggle('open');
+    });
+
+    document.getElementById('saveSettings').addEventListener('click', () => {
+      const checked = [...document.querySelectorAll('#genreChecks input:checked')].map(el => el.value);
+      localStorage.setItem(STORAGE_KEY, JSON.stringify(checked));
+      document.getElementById('settingsPanel').classList.remove('open');
+      renderArticles();
+    });
+
     fetch('./today.json?t=' + Date.now())
       .then(r => r.json())
       .then(data => {
+        appData = data;
         document.getElementById('updated').textContent = '最終更新: ' + data.updated_at;
-        const list = document.getElementById('list');
-        list.innerHTML = data.articles.map(a => `
-          <a class="card" href="${a.link}" target="_blank" rel="noopener">
-            <span class="genre">${a.genre}</span>
-            <p class="title">${a.title}</p>
-            <div class="source">${a.source || '外部記事'}</div>
-          </a>
-        `).join('');
+        renderSettings();
+        // 初回アクセス時は設定パネルを自動で開く
+        if (getExcluded() === null) {
+          document.getElementById('settingsPanel').classList.add('open');
+        }
+        renderArticles();
       })
       .catch(() => {
         document.getElementById('updated').textContent = '記事データをまだ取得できていません。';
