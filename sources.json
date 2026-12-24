@@ -1,0 +1,32 @@
+{
+  "exclude_words": [
+    "衝撃", "ヤバい", "朗報", "悲報", "炎上", "まとめ", "【速報】",
+    "AI", "ChatGPT", "Gemini", "キャンプ", "釣り", "投資", "NISA", "暗号資産", "仮想通貨", "株"
+  ],
+  "genres": [
+    {
+      "name": "林業・木材・農業",
+      "url": "https://news.google.com/rss/search?q=林業+OR+稲作+OR+酪農+when:3d&hl=ja&gl=JP&ceid=JP:ja"
+    },
+    {
+      "name": "建築・土木・インフラ",
+      "url": "https://news.google.com/rss/search?q=橋梁+OR+ダム+OR+舗装+OR+建築基準+when:3d&hl=ja&gl=JP&ceid=JP:ja"
+    },
+    {
+      "name": "繊維・素材・物流",
+      "url": "https://news.google.com/rss/search?q=繊維+OR+化学素材+OR+海運+OR+コンテナ船+when:3d&hl=ja&gl=JP&ceid=JP:ja"
+    },
+    {
+      "name": "法改正・知財・行政",
+      "url": "https://news.google.com/rss/search?q=特許+OR+省令+OR+条例+OR+審議会+when:3d&hl=ja&gl=JP&ceid=JP:ja"
+    },
+    {
+      "name": "考古学・古文書・美術",
+      "url": "https://news.google.com/rss/search?q=遺跡発掘+OR+古文書+OR+文化財修復+when:3d&hl=ja&gl=JP&ceid=JP:ja"
+    },
+    {
+      "name": "医療・創薬・歯科",
+      "url": "https://news.google.com/rss/search?q=治験+OR+新薬承認+OR+歯科医療+when:3d&hl=ja&gl=JP&ceid=JP:ja"
+    }
+  ]
+}
