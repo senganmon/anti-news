@@ -8,7 +8,6 @@ from datetime import datetime, timezone, timedelta
 JST = timezone(timedelta(hours=9))
 
 def fetch_rss(url, exclude_words):
-    # 日本語を含むURLを安全な形式（パーセントエンコーディング）に変換
     parsed = urllib.parse.urlsplit(url)
     query = urllib.parse.quote(parsed.query, safe="=&+:?")
     safe_url = urllib.parse.urlunsplit((parsed.scheme, parsed.netloc, parsed.path, query, parsed.fragment))
@@ -21,7 +20,6 @@ def fetch_rss(url, exclude_words):
     for item in root.findall("./channel/item"):
         title = item.findtext("title", "").strip()
         link = item.findtext("link", "").strip()
-        pub_date = item.findtext("pubDate", "").strip()
         source = item.findtext("source", "").strip()
         if not title or not link:
             continue
@@ -30,7 +28,6 @@ def fetch_rss(url, exclude_words):
         items.append({
             "title": title,
             "link": link,
-            "pubDate": pub_date,
             "source": source
         })
     return items
@@ -41,30 +38,30 @@ def main():
 
     exclude_words = config.get("exclude_words", [])
     genres = config.get("genres", [])
-    random.shuffle(genres)
 
-    picked = []
+    genre_list = [{"id": g["id"], "name": g["name"]} for g in genres]
+    articles = []
+
     for g in genres:
-        if len(picked) >= 3:
-            break
         try:
             items = fetch_rss(g["url"], exclude_words)
             if items:
-                choice = random.choice(items[:10])
-                picked.append({
-                    "genre": g["name"],
-                    "title": choice["title"],
-                    "link": choice["link"],
-                    "source": choice["source"]
-                })
-            else:
-                print(f"No items found for {g['name']}")
+                random.shuffle(items)
+                for choice in items[:2]:  # 各ジャンル最大2本ストック
+                    articles.append({
+                        "genre_id": g["id"],
+                        "genre": g["name"],
+                        "title": choice["title"],
+                        "link": choice["link"],
+                        "source": choice["source"]
+                    })
         except Exception as e:
             print(f"Error fetching {g['name']}: {e}")
 
     output = {
         "updated_at": datetime.now(JST).strftime("%Y/%m/%d %H:%M"),
-        "articles": picked
+        "genres": genre_list,
+        "articles": articles
     }
     with open("today.json", "w", encoding="utf-8") as f:
         json.dump(output, f, ensure_ascii=False, indent=2)
