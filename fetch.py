@@ -1,13 +1,19 @@
 import json
 import random
 import urllib.request
+import urllib.parse
 import xml.etree.ElementTree as ET
 from datetime import datetime, timezone, timedelta
 
 JST = timezone(timedelta(hours=9))
 
 def fetch_rss(url, exclude_words):
-    req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"})
+    # 日本語を含むURLを安全な形式（パーセントエンコーディング）に変換
+    parsed = urllib.parse.urlsplit(url)
+    query = urllib.parse.quote(parsed.query, safe="=&+:?")
+    safe_url = urllib.parse.urlunsplit((parsed.scheme, parsed.netloc, parsed.path, query, parsed.fragment))
+
+    req = urllib.request.Request(safe_url, headers={"User-Agent": "Mozilla/5.0"})
     with urllib.request.urlopen(req, timeout=15) as res:
         xml_data = res.read()
     root = ET.fromstring(xml_data)
@@ -51,6 +57,8 @@ def main():
                     "link": choice["link"],
                     "source": choice["source"]
                 })
+            else:
+                print(f"No items found for {g['name']}")
         except Exception as e:
             print(f"Error fetching {g['name']}: {e}")
 
