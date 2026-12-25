@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026/12/24 16:48",
+  "updated_at": "2026/12/25 10:12",
   "genres": [
     {
       "id": "deep_hobby",
@@ -66,86 +66,93 @@
     {
       "genre_id": "deep_hobby",
       "genre": "ニッチな趣味・収集",
-      "title": "模型界の東京オートサロン？ 毎年恒例『ホビーフォーラム』の話【長尾循の古今東西モデルカーよもやま話：第26回】 - AUTOCAR JAPAN",
-      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFAzc081NkFhSVE3bERrODN2LVVIMm9fN0ZiaUlURXRQR1dETEhnM0ZpdzBORmlVaEhGM055am9OYUNWMlVfUGkxMlA2WQ?oc=5",
-      "source": "AUTOCAR JAPAN"
+      "title": "『コレクター・ユイ』とコラボ｜DiCE池袋店で限定グッズや特別メニューを展開 - Amusement Japan",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFA1dXNZeW1KLUg5eXBhcWpubjNIWmxtWHdlcWZHN0MxZ0g1T2dhazdRZWxJMkV4TDNVVnlfNm5fRjZqUGUtczFkalJrcDNVUTJyeUN0MTBEclRmUHVUTjRaWkQ5eTQ?oc=5",
+      "source": "Amusement Japan"
     },
     {
       "genre_id": "deep_hobby",
       "genre": "ニッチな趣味・収集",
-      "title": "10代から80代が通う「ずっと卒業しないで大丈夫なお店」。イーザッカマニアストアーズが2027年春夏LOOKBOOKのお客さんモデルを年齢不問で一般公募 - 時事ドットコム",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE01cFpuSGtzbjFKeXBsdjY5dGx0Mkh3ZnFaanZQSUN1U2hTNHVXbnZSY1ZiWUVMLVNkQU9sVG9KU1ZqajU1YUJiTjA4VmVGdkEwb1V2ZHluTkJfa01TazRzMXBkTGFENE53NkRV?oc=5",
-      "source": "時事ドットコム"
-    },
-    {
-      "genre_id": "food_history",
-      "genre": "食文化・郷土料理の雑学",
-      "title": "日本の発酵文化を伝える「NATTO POWDER」、欧州市場へ。英・仏・独3カ国対応の商品を英国に向け出荷 - 時事ドットコム",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1JTlVEdnNuMnQxSUl0RzZhdUhjcjBGZkE1T1ZCUDM3dm1UR0psb3NzSURoZkFla0RnUHV2eF84ZXE0SllNLUxjYnlUaGt1RW9naU81b04tc3JTUmYyTnRCdGY3VFh5SjdYaWsw?oc=5",
-      "source": "時事ドットコム"
-    },
-    {
-      "genre_id": "food_history",
-      "genre": "食文化・郷土料理の雑学",
-      "title": "伊達家の食文化を学ぶ、だてじゃない腕前＜みちのく＞ - 河北新報オンライン",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9JNzJoaTl4bVJyN0dOOFp2SjRVTVRBZ0Q2a3hFZ1FDVHRpS2lETW9VVkQ0SEpidkNzdG50eDlIcGpNcEpEZV93YnZLejNUMTI2d0pQNWw3cGtvalU?oc=5",
+      "title": "「Snow Man」「なにわ男子」…チケット転売沼にはまり700万円超を売り上げた女性の後悔 - 河北新報オンライン",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9LQnVzd19lX3h6ektKRDFGV29JVm4xTUpNUG9HQ04zSnJ6OXVHMG8zNkhiMzRndnc4c3JkeDZteXpwRHNmVDVpMVRHSHp5ZTlZSjJWN1ItLUV1UGM?oc=5",
       "source": "河北新報オンライン"
+    },
+    {
+      "genre_id": "food_history",
+      "genre": "食文化・郷土料理の雑学",
+      "title": "商業捕鯨、頭数半減でも「食文化」として残す道:IWC脱退7年の現在地 - Nippon.com",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9rTGFwS0VmYkFVdUJxbmFSNno1RHZwMUpPS0FmZDNHc2pkcHVSdm4tbEplYVVybFByWmpWR2JwSE1uMXlFNWdZQ3JRZ2xJTXp3bjJiNg?oc=5",
+      "source": "Nippon.com"
+    },
+    {
+      "genre_id": "food_history",
+      "genre": "食文化・郷土料理の雑学",
+      "title": "【新潟県長岡市】世界も注目する越後長岡の発酵文化を体験。発酵ツーリズム「Hakko chef's table 」を開催 - 時事ドットコム",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBwOG03VXpRMVY4bEJ4YmJ3bVVEaHBjOF9vTWluai1ZbDdZQTQ4UjlEVFJVNjJsdXg5UzcxWGtWemJPRUpFYXo1bVlUN0VnMzZEMVZ0Rm1qN052akFpb1NNVUN4UEN0N3hRRzNV?oc=5",
+      "source": "時事ドットコム"
     },
     {
       "genre_id": "language",
       "genre": "言葉・方言・語源",
-      "title": "＜画像17 / 23＞「花椰菜」はカリフラワー。では「芽花椰菜」はなんて読む!?野菜・果物の難読漢字 - ウォーカープラス",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5SMHc3N3MxczVHTkMtS0NMaGdiam9KeTQ1Z1dJeFBPT0lxVGs4TnFJTDRBUVBJS19QNnpicVo0aWFGanduYlBxRHZ4X3RSWlRUUVlYV1Utc0JhX1VMTkw1WDNDWTQtM3BDYmNFWjh5T2Z4dGFDRTVWMFBkWmZuY3M?oc=5",
+      "title": "＜画像8 / 23＞「花椰菜」はカリフラワー。では「芽花椰菜」はなんて読む!?野菜・果物の難読漢字 - ウォーカープラス",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5UOW5SamlnR2h3R2hmV2lnVlFVekpUbDZRdTVQR2FENl9HbHd4Vi1PVE5lc2FWaW90NG1ST1l0NnBIWi1mMExRQWx4dGRaZktPTjN3dGNyZ2Y0alRHZ0JITmVpMV9IejNUVzJTOGo1anQ0UE53b1ZBVUxmMkpBdUU?oc=5",
       "source": "ウォーカープラス"
     },
     {
       "genre_id": "language",
       "genre": "言葉・方言・語源",
-      "title": "【コラム】韓国、メモリー強国から総合半導体強国へ (中央日報日本語版) - Yahoo!ニュース",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPaTV6YTRnTTFlOUMyajdNRVJtTmZKVlpJLXZ6NVdBWHd4ekRlRURZV19ZdHFSaThXem1FUnMzd0ZGXzcwRDJVaE42VDNMSlNLT0RSei12TlFBOHZKc28xWnpsN0E2cXpldEFzNDlpdy03UGVUYkxYVGNBLWxHWTJ0VWVfVjBJN29rZzk4aDRB?oc=5",
-      "source": "Yahoo!ニュース"
+      "title": "＜画像14 / 25＞「お心配りをありがとうございます」など、さらっと使いたい大和言葉20選 - ウォーカープラス",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE14b3h0TzNqV3dhZXN0bWtqVkdCQlZqZzAxdERyakRXQmdTVzhVbnZjMU4xdUNtNDlRZjR0VUhPWXRWdF9TOXROZW0weG1QSHJod1hEdENTdFpFTmp3ZDBYQ21IRXE4OE44OEVZSTNBOFViOG85dnRzYUhpaFVKM28?oc=5",
+      "source": "ウォーカープラス"
     },
     {
       "genre_id": "history_trivia",
       "genre": "歴史の裏話・古地図",
-      "title": "長距離を走って考える【人と食を巡る思索の旅】ボルボEX90で行く 諏訪〜日本海 - カー・アンド・ドライバー",
-      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE01aVloQ1FXdXpBVlk2amptQlVZcUtCbXdQYXBMaE9KOVlkVkdQcHNTNmZiQjFtcWw2WWs1UnVvc3FFb00tN0JnZDBxaXBKcXIyYlRnUHJKQkU?oc=5",
-      "source": "カー・アンド・ドライバー"
+      "title": "本部から“通達”!? 昭和と令和で様変わりした競輪選手の「服装」/連載コラム | 競輪コラム - netkeirin（ネットケイリン） - netkeirin",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBUNm5aYlJoMFFfbUdIeTJTVGE3dGNDN0Vla1EzTFpZUFRNb0hFTlNvdE10aGg4bllqSlhWaHQwam9HS3RBQXp0X2xRelVxV04zR3c3ZFlUOU96Z1kwbzJlaUV5RkJHLURrQzYw0gFwQVVfeXFMTWIzWExWWU93MUdPLXFsaE5XcTZuZlIwazBtd3ZuWGhwZ3JhblZILWZPaGNJZHdHeERtS1MxTzFOTEdIMWhubEJ1N1BxTzNid29RTFJDT3RzMjdQQTRELTl4cmYtMXZwWEZTZ05maTdmSw?oc=5",
+      "source": "netkeirin"
     },
     {
       "genre_id": "history_trivia",
       "genre": "歴史の裏話・古地図",
-      "title": "「福袋」はいつから始まった？ ドラクエ福袋の抽選販売で話題 - J-CAST ニュース",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQdEhQWlVJNURTeWtHOVlrTk51WXNHT2dFWjJDSG90cmxpcTljSmNRbW1aSDAzRlNNUy1TelFRSlVDYTBWdXVSb2JiUmlvd2FfSXBNWDNsZVpoNXlvdGp4VTZobTU4UlRpUUQxcGxmQWJNOU56aXFPNklQdGhoVVMxcEtzTzRPbkE?oc=5",
-      "source": "J-CAST ニュース"
+      "title": "江戸時代から続く唯一の工房「佐土原人形店ますや」（宮崎市佐土原町）12月15日にリニューアルオープン - 西日本新聞me",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9vVmtmVFYtT1ItMmZVS1gxN3Q5eU5lTnNaLU5tb1dqS1c0d2lPVHZDeFpTX0JzRWZZUkNDbVp3Z2FiNjVPS0RZel8xUVd0bUwyVmZfd2h3?oc=5",
+      "source": "西日本新聞me"
     },
     {
       "genre_id": "architecture_art",
       "genre": "建築・工芸・デザイン",
-      "title": "福島県大熊町の複合施設 FUN EAT MAKERS in Okumaが「JIA優秀建築選2026（100選）」に選出 「ARCHITECTURE AMA AWARD 2026」Goldも受賞 - 河北新報オンライン",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5OaEh4NW0teHBhcEZWWDUxT2duX2hEUXU1b25GOUlwX3BqU2Q4SnBVWkZRazF5eEJjcjVyXzRYV1c4MkFnNzdDd01kN1ItQ0VmRGd0QkhFRl9iaE55d1R2WTRmaC0wdVBZejV5eg?oc=5",
-      "source": "河北新報オンライン"
+      "title": "「【画像】バズらないけど誰かのお守りになる演劇を。30歳の変化を描くかるがも団地『エヴリバディ・フィールズ・ザ・セイム』藤田恭輔、宮野風紗音、古戸森陽乃 インタビュー」の画像1/10 | SPICE - エンタメ特化型情報メディア スパイス - エンタメ特化型情報メディア スパイス",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5zNUNYdnNPTVZrR19LWTVHR3BWYWMzZklsTnVQdmxXemZ5YXNQNkZKM21zdzFxb3B2dUhTZlp4dTE1YXBXX0xqai1IcDhiNHdxRWhZRUhDUXc?oc=5",
+      "source": "エンタメ特化型情報メディア スパイス"
     },
     {
       "genre_id": "architecture_art",
       "genre": "建築・工芸・デザイン",
-      "title": "日本三古湯の一つ、道後温泉を独り占め 大正時代の木造建築が残る全４室の宿「道後温泉 旅館 - ニコニコニュース",
-      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE53MmpqbG9fMV9xNE1JVFB5bFROWkFNTWhwNWNLcUFaNVVXaGxvMzIyUGVTRG9JU09kNkhWbjc3U1lJSmxFdG1leGNuQnFFSkpsZHpiUA?oc=5",
-      "source": "ニコニコニュース"
+      "title": "2026年総ざらい！日経アーキテクチュア主要記事一覧（2ページ目） - 日経クロステック",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE11Z2ZCRW05dUlrVEhROEd6ZUxKc0toY0VkMUpzc3ZjUVlBUmJIa2xZamFscWYxV2RFQ1ZNcGFGUGJXWFk1YlFUa0kyWFlNa0N5VXhGLTFEUGNFbmpKdjRUOTNHT05ZcEpObVhkUndQSGYtdw?oc=5",
+      "source": "日経クロステック"
     },
     {
       "genre_id": "nature_science",
       "genre": "生き物・自然・宇宙",
-      "title": "【国立科学博物館】国立科学博物館主催 第43回植物画コンクール入選作品決定 - ニコニコニュース",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBRb2JWRElQT0ppYkpuR185SUxJaHdZbkxJaWUwS3FUU09kRFpXbnB4YXJweE1vTnktYUh6RFkwN1dtT2x5dkh5UUNoS3B1dmF6aG1rZTRSN2toNmV6TzN2RVlDejRBOGpq?oc=5",
-      "source": "ニコニコニュース"
+      "title": "南極から宇宙の謎に迫る。星の誕生を探る関西学院大学の宇宙研究、その最前線を学ぶ～南極で観測活動中の瀬田益道教授と学生・生徒がオンラインで結ぶ - 関西学院大学",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1XSkZyYm9rS0s0Zm03OHNub2xzTV8wVzhIYl9veXBrMlItNVk5d2ZKbjE4Nzk0VDRUOXhEOVo4akhJTS1MTU9qT3dfc0g4Qk5HaE9B?oc=5",
+      "source": "関西学院大学"
     },
     {
       "genre_id": "nature_science",
       "genre": "生き物・自然・宇宙",
-      "title": "キオクシア、熱で劣化を回復させる「自己再生SSD」の研究開発を開始 市販品を低軌道で活用へ - sorae 宇宙へのポータルサイト",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBUYXRqbnk4UFY5enJnRkxoNFpxTFotU09IUFEwTncxVVlUZVJaN2R2TE1vUXNfTGZfbW5JeWtfTUVFQVBpdDlpRDc5eDJWZUZRX3VZcXZQZERxUXZXcHdCSjUwQnIyTmpUdUJsbHhPMA?oc=5",
-      "source": "sorae 宇宙へのポータルサイト"
+      "title": "植物の炭素吸収量、AIで1時間ごとに推定　韓国研究チーム - Chosunbiz",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPUnp1UHpFemRkNVVzZDlOd1hmbF9YY0FWU3lkS1FvcGZ1M1pIaGdKamJ3T1RtaU1wV1RraEx5djRmSHFPSHpSNk14dDFxRnhram14ZHN6dDVIX2JLV0stSVRxMFJVdGNNNkhnbFVBMmcyUU5PWExBdTZyd0hhT2lsNNIBlAFBVV95cUxOSHBucWI3OFJ5cVpyVGoxYWRyYzRSZkhTeWpqWmNCX0dTWnN1RXNCc2t0RXhaejA1QVVIU2oyWU42Y2xlekcycjhhNWUyMDJteUFDM3RVdmUyV3VMMGlrV25jMWY2RnJQYzl4aWVZMmxfT0JobXU0ckNVMENUd3FUMXFIMWVqX1pEWlZaX1dwNktTV3hV?oc=5",
+      "source": "Chosunbiz"
+    },
+    {
+      "genre_id": "book_essay",
+      "genre": "読書・エッセイ・思想",
+      "title": "「続編の予定はありますか？」ドラマ「カフネ」の原作者・阿部暁子と瀬尾まいこが自作を語る【対談・後編】 - Book Bang －ブックバン",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1zR2E5Qkx2eEF3a1Q4cUNwb3RBcG5kYjQzRl81NGJaNjlBX215X25pV3FlZVg0Q0VOWllwSWotOTN5ZEQ3aE9MMDVWNG8zNkVXSzJleU9rTEJON090OW9FWDdjOFZmZlpVTjc1Y0RVcw?oc=5",
+      "source": "Book Bang －ブックバン"
     },
     {
       "genre_id": "book_essay",
@@ -155,123 +162,116 @@
       "source": "時事ドットコム"
     },
     {
-      "genre_id": "book_essay",
-      "genre": "読書・エッセイ・思想",
-      "title": "山下美月、初エッセイ本の限定特典はアザーカットBOOK 本人撮影の“Vlog”も見られる仕様に - 河北新報オンライン",
-      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9pYlhyM1I2QzM5U3FMZHBUT1Rud285TmZIRjBNMkQ3cjZDd2RTVWhYRGZ1RWhoNUxacURvbDNuY2NuM3dtLTZFSkVWZmhCTVF5a1htR3FuV2lPNzVKekE?oc=5",
-      "source": "河北新報オンライン"
-    },
-    {
       "genre_id": "music_culture",
       "genre": "音楽・映画・舞台",
-      "title": "「証券・金融のまち」日本橋兜町がジャズに染まる6日間 「JAZZ EMP@Tokyo Financial Street Vol.9」を2027年１月31日（日）に開催 - 時事ドットコム",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9fMGo3eDc4YVNjckRrcmJCcHpZTlQ0Vl9aSjVNOGZJby05RFBMcGlJQ0sxVVBfZ2s2SjQzeExGMUNPc1Y5djFPbGF3bmV5UkFZcUx5N1dvdE5DOEFaUGxfcWxBV2hiWHI3UzhV?oc=5",
-      "source": "時事ドットコム"
-    },
-    {
-      "genre_id": "music_culture",
-      "genre": "音楽・映画・舞台",
-      "title": "ドリーマーズ・サーカス（Dreamers’ Circus）は只者ではない――来日公演を控えるデンマーク発トリオの〈古くて新しい音楽〉とは? - Mikiki by TOWER RECORDS",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1zTXIzX0JaYklVeUpjM2N3TUtqMGdQNlp3T1ljNng3MTdzODlVR3JUSDlBRmNfTUNlbW9Mbk03em12MFlpSnJiSG5ZSGlYY3U1akE?oc=5",
+      "title": "ベンジャミン・ブリテンの傑作オペラ「ピーター・グライムズ」14年ぶりに新国立劇場で上演 〈貧困と孤立〉の物語を新制作でどう描く? - Mikiki by TOWER RECORDS",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1NOW1Ib0RyeDFLUjBWaHpvSERQSzN4TTlvWjdfR3lsem5uODdweWZzd1lQQXE0SHhEOHlaNklLWVlraWxzZVdEVzRmZk5KQ3o2T2c?oc=5",
       "source": "Mikiki by TOWER RECORDS"
     },
     {
-      "genre_id": "travel_local",
-      "genre": "ディープな旅・秘境",
-      "title": "「業務妨害ですね」銭湯の“残念なお知らせ”に怒りの声。「迷惑極まりない」「謝罪して欲しい」 - Excite エキサイト",
-      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBwZ2lTeUN0dVIydnNZWDIwUnVvNnBHTHZBQW5Jakc5a0d5MDVtNUxTU0tEY1VlTHh4eWdRRWFoZzFjNWtXZ0R0TGhoZFlpWlBDOFVPRHZJMmJia2VEX2ZkWFJZQQ?oc=5",
-      "source": "Excite エキサイト"
-    },
-    {
-      "genre_id": "travel_local",
-      "genre": "ディープな旅・秘境",
-      "title": "離島甲子園の決勝を終え、記念撮影する選手たち＝8月、島根県隠岐の島町 - 転機迎えた「離島甲子園」 27年大会、初の本州開催へ 会場、財源の確保課題 - 写真・画像(1/2) - 西日本新聞me",
-      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBUaWhBa055YVNRdEw5a2Y3WWp1dVVhVmo1SGpLQmdINEVvcHB2ZDBmUTNQTTNTNkc5TkxmUHF4TS0tYWJZUGlvQ09nbzRRQkNmdGtSWXQ1QQ?oc=5",
-      "source": "西日本新聞me"
-    },
-    {
-      "genre_id": "sports_minor",
-      "genre": "マイナースポーツ・格闘技",
-      "title": "うっかり誰に投票するか見せてしまうマヂカルラブリー・野田クリスタル。投票用紙には「囲碁将棋」 - ナタリー",
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE01UUJtRmNPUURxZS1fWmdBYjVCdVBEcGowUHNoRDJpZjVkOUlMQXpSVzJfSlZyOUQyazdGakR2MjhadkNZUkFvbjR3SF9ELTVYb0dLd3VQN2ZlaDVVWTNtQUtYRUNjdw?oc=5",
-      "source": "ナタリー"
-    },
-    {
-      "genre_id": "sports_minor",
-      "genre": "マイナースポーツ・格闘技",
-      "title": "攻玉社中、将棋部 関東大会と全国大会に出場決定|中学受験情報 朝日みつかるナビ - 朝日新聞",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBMcDZDd190V1FCX1JURVVYeTJaVmJBZUNGc2RWRzBBNFJRd3JiR1NjUkdSMnZSNW9FWEwzZ1dNODV1TktMTjZseXFGRFJleDluZFhjMEdaWXBZZw?oc=5",
-      "source": "朝日新聞"
-    },
-    {
-      "genre_id": "camp_outdoor",
-      "genre": "アウトドア・釣り・自然体験",
-      "title": "安全登山へ山岳部高校生ら研修会 那須雪崩事故１０年、風化防止も - 沖縄タイムス社",
-      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1FWmJqWGhlWldTUGJQNHZuU0pxbEU5Z3k2VWdyQk4tQVFtallpUEw3ZDFWdU1sSWsxVkRuUjZxMWJGQ0NBUVV4QUNjZThHN00yV3RZcEpnY3hVRDI1Unc?oc=5",
-      "source": "沖縄タイムス社"
-    },
-    {
-      "genre_id": "camp_outdoor",
-      "genre": "アウトドア・釣り・自然体験",
-      "title": "【巨人】松井監督の初陣、来年2・16DeNA戦 春季キャンプ対外試合の日程を発表／一覧 - 日刊スポーツ",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOcExMRzZZLXJOQ0Fqd3JBa0hCeTh0aVgwbVJoSWN0MHdycC02Ym1iM0gycTFDWFF2QlRUbkVUaWR5T0JqSE5oNl93OU41MUp2Y3lRMDh1Y28yVWNPbXJaRkx6WVpBdVBfSThhcnV4dGVUMnVpa1dXb21WbV9CM0F3MXZWZS1EQnFWbF9ERm5PTUxoVDVGNF9VNzBkcThndkdMU2RDQVp2MVJySFVvd25rQg?oc=5",
+      "genre_id": "music_culture",
+      "genre": "音楽・映画・舞台",
+      "title": "国連クラシックライブ協会「クリスマスコンサート」18日は日本の国連加盟70周年の日 - 日刊スポーツ",
+      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBQUlNFWEtsNUlzeHBTNzhfbVRlWTcxa2txNjFMVjd1ZmtLdEVQVW5vVk9JMC1YSjZVOEZjN2hGVzdLMlhtVTdVUUwxR0FaVGk3bEh2WV9xNnV3OHBNbXQ1TUN6Y1p1UG1HZk02US1LY1U5V0VmRDR0eXNEWDbSAX9BVV95cUxNMXdVcl9SQkhmYVZUSTZqbTRCdXBBZjVJdXJwcmpHTGJoUjl3VmhGelhaam9ydzBGQTdsTzFFSFNUMzY5UE9xdXdFbFhhSTNrVl9acEJRdGdtZmlXUlZlejBGdHRWUVM3Tms4SmVicVBTWW9USTVZY3Y1RUNnSzI4?oc=5",
       "source": "日刊スポーツ"
     },
     {
-      "genre_id": "tech_ai",
-      "genre": "テクノロジー・AI・ガジェット",
-      "title": "【西川和久の不定期コラム】1.6bitでも城は建った！DeepSeek-V4.1-Flash-1214を64GBのPCで試してみた - PC Watch",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5POWdTcHF6TGMxaGF2V3lHbHB0V1pmMnVHc2lMeEJvSDFQX2VidmJkOTdOLXJsbFZCVm54WENQZXRqTTl2RjRYY1FvVUVIWVQtNjZpbXh6VGlvZWZQM1Ezc0FyMU1zTTFLZWtFVG1BOEEzcUE?oc=5",
-      "source": "PC Watch"
+      "genre_id": "travel_local",
+      "genre": "ディープな旅・秘境",
+      "title": "《年始報道特番》八丈島・新島・青ヶ島…東京の離島を巡る 魂の“島酒”ドキュメンタリー『東京の島酒を求めて～黒潮の島々、造り手たちの物語～』2027年1月1日（金・祝）18:00～19:00放送 - 時事ドットコム",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBWY2YwY2hlelMxMmctWVpZM0NmazQwcUtzSWJHaThzSUc2TXA2U2t3RzNNMlZQWUp4MUZDSEo3dkhZa3poY24ya3NSd2JfdEd3aXlxNWstenhMbUdpT00xdGVHRXVXcm1LbHI0?oc=5",
+      "source": "時事ドットコム"
+    },
+    {
+      "genre_id": "travel_local",
+      "genre": "ディープな旅・秘境",
+      "title": "NMB48・板垣心和、岡腰星来、龍本弥生が銭湯で仲良く入浴！「B.L.T.2027年2月号セブンネットショッピング限定 NMB48表紙版」の表紙&裏表紙を公開！ - 時事ドットコム",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBUUjhqUks5ZDRldXpnMVM1STQwZVg0dkZXTTBBOFRVbHRyek1yRkZRYkNzbEF0QjljYV9WTVJOUnFJQ0tzOUFzUUFpdEdKbGxNbDR6UFFGeWxob2drRHFsR09mZTNaR0dRRWRR?oc=5",
+      "source": "時事ドットコム"
+    },
+    {
+      "genre_id": "sports_minor",
+      "genre": "マイナースポーツ・格闘技",
+      "title": "安定感◎の快勝譜 伊藤沙恵女流王座が快勝で４強入り 第20期マイナビ女子オープン本戦 - マイナビニュース",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1KNmlzcmZiYWV1NmxKS2x4YWpNUTZheTBnZGxra09ROTZGZnVBR3VjV0pWTEl4c1pkcmJVS3Zqa2s5bk1yTGFEaGVIV0d4Z25ZdllLOG1pTVNScGJL?oc=5",
+      "source": "マイナビニュース"
+    },
+    {
+      "genre_id": "sports_minor",
+      "genre": "マイナースポーツ・格闘技",
+      "title": "渡辺九段、藤井棋王に挑戦 将棋、２月に静岡で開幕 - 河北新報オンライン",
+      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE12M0JJemo0ci14SGk5YVhfVnJVTGRGLXVDY1NSbnZVc0lLMmQxdzhnd1dEbUViZjBVVEFUOTBaVWtwdlRXZDlMdjZXYVZzWXBJaExrQzB6WDJtS0RVZ05jVlktVmU0UXBHdXM3MHhZQWdsX2ViZFRtamowZUEtQQ?oc=5",
+      "source": "河北新報オンライン"
+    },
+    {
+      "genre_id": "camp_outdoor",
+      "genre": "アウトドア・釣り・自然体験",
+      "title": "【練習後コメント】堂鼻起暉「よりよい状態で試合に入っていけるように」（12月23日） : 縦に紡ぎし湘南の - タグマ！",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1NUlBDVVU5ZWFKVDJ3U0tWWXFON0dZRUg2N2xrSFZsZGN2Ym1fU1pHT0dIcmVla3VTQmVoY1ltc0VUNUdNa0dvaHlXSkdKbkkwbjMtVkNZdS1UWU4xVURaWA?oc=5",
+      "source": "タグマ！"
+    },
+    {
+      "genre_id": "camp_outdoor",
+      "genre": "アウトドア・釣り・自然体験",
+      "title": "河口湖のボートワカサギ釣りで456尾！ ゼロテンション釣法とタナ調整が奏功 - Excite エキサイト",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9ZVklBRE1LdkZjQUxzZTNGRXpNTmdUbkFtSWhNYkE5N2VETVpWc3FmcjB2YWh0WHl2Y2FyYWVBdEtKLXBrc3ZIN3MtTV9wT0RfZXRWSmlHUFMzV0RPWDJBcndJT0UxRU9Eakg3NHVuVEo?oc=5",
+      "source": "Excite エキサイト"
     },
     {
       "genre_id": "tech_ai",
       "genre": "テクノロジー・AI・ガジェット",
-      "title": "【有馬記念2026】AI評価1位は単勝オッズ想定10倍台 ダノンデサイルを上回る - netkeiba",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9VTXQ2X1NZaDZhbnZrOHZmSEdmb1JKUTVzdnRfZUJEamdLOG96UGhaR2RrRzlIN3dqS0JMRVd4Ri1TS1ZqaVFraG5TMWliWEFveUVrWEh2UXdHcXJOT2tJ?oc=5",
+      "title": "【朝日杯 FS予想】競馬歴 25年の知識と経験を詰め込んだ AIの使い手！ 直近 1か月で回収率 207％と絶好調な予想家に丸乗り - netkeiba",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1lMzB5ckM3ajJsNlhadmZhaHFPT0QzTm01cm9FZ2FlcEpSTmxOWjhvTlMwTWlSRS1tM0NWTG5pd3RSMXRjbzBSOGZ2UHhzYl92aExGaXk3RW1XN2p5UFZQbUln?oc=5",
       "source": "netkeiba"
     },
     {
-      "genre_id": "money_biz",
-      "genre": "経済・投資・ビジネス",
-      "title": "プライベートデット1.8兆ドル市場の実態とは 金融庁が海外4カ国を比較、日本の資金供給と規制課題を整理 - liv-plus.jp",
-      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1EbXQzcU9EcHplYzhCeDVGSmNNekx6UEdzQUs4Z1dZT1NmRDRVYVpNNEpqSFkxeXZrLXZ5eW9ta0NxdmhCRlp1dElUa2tkUQ?oc=5",
-      "source": "liv-plus.jp"
+      "genre_id": "tech_ai",
+      "genre": "テクノロジー・AI・ガジェット",
+      "title": "【識者コラム】科学はうそをつかないか ＡＩ時代、失われる客観性 佐伯啓思 - 山陽新聞",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5hZnBTQjVTYzRxTEhPSXVTc19wZ2FqZ0RaVWxBUkVjeWo0dWY0c0VMODhTNmllQnNfc01yczlpNF8teUJIRkhHd01BVHpZazJvMEE?oc=5",
+      "source": "山陽新聞"
     },
     {
       "genre_id": "money_biz",
       "genre": "経済・投資・ビジネス",
-      "title": "なぜ東京の家賃は上がり続ける？物価高・建築費・人口から原因を検証【東京の家賃はどこまで上がる？ 第2回】 - liv-plus.jp",
-      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5FNWFyUkxicW16SGM4X21FMU01SmJZUzZsVll4SVBiSlpNNWhxYXlJRTVfUjkxMDA4bmZZOGpoNGwtM1MwbWlsVWQ4bVBuOWtC?oc=5",
-      "source": "liv-plus.jp"
+      "title": "不動産投資のプランをAIで分析・比較するときの注意点は？ 抜け落ちやすい指標やシミュレーション結果の見方 - HEDGE GUIDE",
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1OcjhXdlpDcnhMQUE5VU80eW45MnF3WFpGTEg1Zk4xRmV2RkdDbHJkeFloc1JNMVprSVNlbTVNb0VNR18wZDZVN1A3Q29ReS1aNml5Y2FVUHBoSlhRaU1pbm5WZDl1NEhERmNyWHdiX1RSTnFxcnZsczNR?oc=5",
+      "source": "HEDGE GUIDE"
+    },
+    {
+      "genre_id": "money_biz",
+      "genre": "経済・投資・ビジネス",
+      "title": "量子関連 世界株式戦略ファンド（為替ヘッジあり）[7931126B]（運用会社 : 三井住友ＤＳ） - 日本経済新聞",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9XZEx0aWV1OHYtTU15Snhhekp4dlNtVXc0ZmJhbURNd0lZUlE1emM0SzNkTWNnTFVkbG9WeGsxMXdWUjR6bE8yUVpQSGtRd1l0ak0yU2I4YW9VbmhWbzEwU1UzVQ?oc=5",
+      "source": "日本経済新聞"
     },
     {
       "genre_id": "fashion_lifestyle",
       "genre": "ファッション・雑貨・文房具",
-      "title": "スタイリスト・井伊百合子の連載コラム「ねことの暮らし」。今週は、ねこがいなくなった日のことを。 - ｄメニューニュース",
-      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPbnM4N29QWkxUZGtEZ3lRNl9vZFFPc3BTTjVjdl83NVpLQmNRbTdsX1lsdXQ1aWZPTXVlM1dIQkFwaUpiZ1VfTWZMYXZTXzllOV80RUlobGI3U0JuNk9pczMzZmUxWFVYVFZmRXRuSGZKNnIwcFM4VlNXOGNOS01zY2JmRlHSAYQBQVVfeXFMT25zODdvUFpMVGRrRGd5UTZfb2RRT3NwU041Y3ZfNzVaS0JjUW03bF9ZbHV0NWlmT011ZTNXSEJBcGlKYmdVX01mTGF2U185ZTlfNEVJaGxiN1NCbjZPaXMzM2ZlMVhVWFRWZkV0bkhmSjZyMHBTOFZTVzhjTktNc2NiZkZR?oc=5",
-      "source": "ｄメニューニュース"
-    },
-    {
-      "genre_id": "fashion_lifestyle",
-      "genre": "ファッション・雑貨・文房具",
-      "title": "店舗数横ばいでも2桁増収の有隣堂 Amazonには存在しない“書店員の偏愛”という武器 - ニコニコニュース",
-      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBHNTJKZi1CUmVTdl95QWQ0ZXBoRDZoTGhlaVBUWGg3cktRTGd1Nmp3SzJoRjNZWFl6cjR1Qkp4SXIzVWRad0RjdFpoT0JHQ1YxeEVQVQ?oc=5",
-      "source": "ニコニコニュース"
-    },
-    {
-      "genre_id": "mystery_urban",
-      "genre": "都市伝説・未解決・暗号",
-      "title": "米SEC、株取引の価格保護ルールを撤廃へ──トークン化株にも追い風か | NADA NEWS（ナダ・ニュース） - Howl.link",
-      "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5jUXVmaUlmT3N3djk0eHdFZS1UT3JoVWtBOGlVM2JEQ1R2TmNYaGFZcVFseDN4S2FvNGdR?oc=5",
-      "source": "Howl.link"
-    },
-    {
-      "genre_id": "mystery_urban",
-      "genre": "都市伝説・未解決・暗号",
-      "title": "Datachain、量子コンピューティング・AI時代を見据えた暗号技術の移行方針を策定。2027年4～6月に第一段階の対策実装を目指す - 時事ドットコム",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9ndmZiOTVsTnlKb05jZlpGZDRRVS1MbTFzXzlHdVdQcVJXQ3RtNmQ0dm9vQ3c2cHRzcEVFbV9NS0ZkcVNNejlqclgtLW9SSHh2emhsRzlLUEkyRk1Da1VtcGZOcEdCR25IaGZV?oc=5",
+      "title": "熱でくるんと上向きまつげに(ハート)粧美堂の人気商品「はさんであがるヒートカーラー」から「ちいかわ」限定デザインが新登場！ - 時事ドットコム",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5LU2w1TFJ6QUYxVXpTQVd6RUlGQVNaandlMmFBUmJndUlaSXJMOENrVHBNY1Izb3l3VGNUeUY3aGtpSGZMQXk4Ty1BYUJBMVRoSnBRQkxieXhWUm9tNW9RMkJSTkNTc1RZeTFr?oc=5",
       "source": "時事ドットコム"
+    },
+    {
+      "genre_id": "fashion_lifestyle",
+      "genre": "ファッション・雑貨・文房具",
+      "title": "楽天市場、3,000ポイント以上の利用時はバッグ・小物の購入割合が約1.5倍 日用品雑貨は約0.7倍 - コマースピック",
+      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE93YWlCbGtlelh5TmhUaVNuZzZjSmFYV3NjbGdxTmpIUzI2NHdmdXBPRW1mV3lqZ2pNT0EzYm5zLWF3YlhRVFl3MlRqMVFfT2tsVXZ5Rk9SWQ?oc=5",
+      "source": "コマースピック"
+    },
+    {
+      "genre_id": "mystery_urban",
+      "genre": "都市伝説・未解決・暗号",
+      "title": "アンソロピックが暗号設計を称賛、Zcashが17％高 - BeInCrypto",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBTZ0c4M3BhbFhUd2JYU3BvWFdpb2UzUzVlUDd3TkFGRXBkNGNoYXN1WUk5TmhLZ2ItQUhNMC1tSTZtVGhiYVQ3V2Fqb0kwejJOb01FNFR2dDRZdDZfWllWU0FYT1dEbmRtRXBrRGVUb1VVNGc?oc=5",
+      "source": "BeInCrypto"
+    },
+    {
+      "genre_id": "mystery_urban",
+      "genre": "都市伝説・未解決・暗号",
+      "title": "東京金融取引所など3社、暗号資産デリバティブの上場可能性を共同検討 | NADA NEWS（ナダ・ニュース） - Howl.link",
+      "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBkaUVxajhodWluOU43Vk9Nc2oyQXI0ZGxYWTc3OXVwdk4xdnBYV1FYTmpHeF9VWFFROWdR?oc=5",
+      "source": "Howl.link"
     }
   ]
 }
